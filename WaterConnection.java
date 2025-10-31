@@ -1,7 +1,7 @@
 public class WaterConnection {
     private static int counter = 1000;
 
-    public static int getCounter() {
+    public static int getreception() {
         return counter;
     }
 
