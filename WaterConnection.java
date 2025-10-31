@@ -12,7 +12,7 @@ public class WaterConnection {
     private int connectionId;
     private String customerName;
 
-    public static void setCounter(int counter) {
+    public static void setcustomer(int counter) {
         WaterConnection.counter = counter;
     }
 
