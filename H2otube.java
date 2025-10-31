@@ -1,4 +1,4 @@
-public class WaterConnection {
+public class H2otube {
     private static int counter = 1000;
 
     public static int getreception() {
