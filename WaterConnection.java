@@ -1,6 +1,10 @@
 public class WaterConnection {
     private static int counter = 1000;
 
+    public WaterConnection(int connectionId) {
+        this.connectionId = connectionId;
+    }
+
     private int connectionId;
     private String customerName;
 
