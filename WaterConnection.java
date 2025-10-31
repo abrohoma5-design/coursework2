@@ -12,6 +12,10 @@ public class WaterConnection {
     private int connectionId;
     private String customerName;
 
+    public static void setCounter(int counter) {
+        WaterConnection.counter = counter;
+    }
+
     {
         connectionId = counter++;
         System.out.println("Initializing WaterConnection with ID: " + connectionId);
