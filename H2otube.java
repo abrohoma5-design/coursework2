@@ -40,7 +40,7 @@ public class H2otube {
         System.out.println("Connection ID: " + wc1.getConnectionId() + ", Customer: " + wc1.getCustomerName());
         System.out.println("Connection ID: " + wc2.getConnectionId() + ", Customer: " + wc2.getCustomerName());
         System.out.println("Connection ID: " + wc3.getConnectionId() + ", Customer: " + wc3.getCustomerName());
-
+        System.out.println("thankyou for chossing our servives");
     }
 
     public void setConnectionId(int connectionId) {
