@@ -9,6 +9,10 @@ public class H2otube {
         this.connectionId = connectionId;
     }
 
+    public static int getCounter() {
+        return counter;
+    }
+
     private int connectionId;
     private String customerName;
 
